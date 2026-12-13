@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo AI Contracts — Index
 
 Created 14 Dec 2026. Original Xgo code, Solidity ^0.8.20, unaudited /

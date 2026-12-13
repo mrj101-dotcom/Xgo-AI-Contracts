@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoAIDataLicence — licences for data used in AI training: licensor, terms hash,
 // price, expiry, revocation. Demo prices only; testnet first.

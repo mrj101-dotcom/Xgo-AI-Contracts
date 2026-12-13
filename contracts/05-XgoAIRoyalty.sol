@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoAIRoyalty — royalties for AI model and data creators: payment splits in
 // basis points, payments recorded per model, claims by recipients.

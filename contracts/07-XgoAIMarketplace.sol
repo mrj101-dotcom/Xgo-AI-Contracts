@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoAIMarketplace — marketplace for AI models/services: listings, purchase,
 // access grant. Demo prices only; testnet first.

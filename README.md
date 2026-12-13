@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo AI Contracts — Separate Set
 
 A complete, separate set of **10 original Xgo AI smart contracts**, covering the
@@ -77,3 +79,7 @@ recorded/logged, not run, by these contracts.
 - Nothing here is deployed, and nothing here moves real funds.
 - Use on a testnet first, get an independent audit before any real use.
 - Not published to GitHub or Gumroad in this run.
+
+## Contribute
+
+Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.

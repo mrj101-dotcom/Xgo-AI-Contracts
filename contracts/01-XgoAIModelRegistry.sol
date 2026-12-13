@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoAIModelRegistry — registry of AI models: version, content hash, owner, status.
 // Original Xgo code. UNAUDITED / EDUCATIONAL ONLY.
